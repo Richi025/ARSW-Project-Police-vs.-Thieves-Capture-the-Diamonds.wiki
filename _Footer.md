@@ -24,6 +24,9 @@ Providing a real-time multiplayer gaming platform that combines elements of stra
 - **Scoring and Ranking System:** Record of player scores and rankings.
 
 ## User Stories
+![image](https://github.com/Richi025/ARSW-Project-Police-vs.-Thieves-Capture-the-Diamonds/assets/138072260/41b780f9-12e5-4b90-b676-e9cc35bbd185)
+
+## Description
 
 ### User Registration
 **As a:** New player  
@@ -93,4 +96,8 @@ Providing a real-time multiplayer gaming platform that combines elements of stra
 - The thieves' team wins if they capture all the diamonds.
 - If the time limit expires, the team with the most points wins.
 
+## Reference Images
 
+![image](https://github.com/Richi025/ARSW-Project-Police-vs.-Thieves-Capture-the-Diamonds/assets/138072260/6cc31422-523c-41c1-9030-d892db9663d0)
+
+![image](https://github.com/Richi025/ARSW-Project-Police-vs.-Thieves-Capture-the-Diamonds/assets/138072260/2abae8ef-1387-417e-a154-66fd578b5e9e)
