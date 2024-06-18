@@ -24,8 +24,7 @@ Providing a real-time multiplayer gaming platform that combines elements of stra
 - **Scoring and Ranking System:** Record of player scores and rankings.
 
 ## User Stories
-![image](https://github.com/Richi025/ARSW-Project-Police-vs.-Thieves-Capture-the-Diamonds/assets/138072260/41b780f9-12e5-4b90-b676-e9cc35bbd185)
-
+![image](https://github.com/Richi025/ARSW-Project-Police-vs.-Thieves-Capture-the-Diamonds/assets/138072260/d075216b-869f-4612-960d-2e936f3d63ba)
 ## Description
 
 ### User Registration
