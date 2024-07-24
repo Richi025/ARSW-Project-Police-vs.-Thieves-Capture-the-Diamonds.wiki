@@ -15,7 +15,7 @@ Combining object capture games in an obstacle-filled environment provides a dyna
 Providing a real-time multiplayer gaming platform that combines elements of strategy, skill, and teamwork. Allowing players to enjoy a competitive and collaborative gaming experience.
 
 ### Key Features
-- **Real-time Multiplayer:** Support for N players divided into two teams.
+- **Real-time Multiplayer:** Support for 8 players divided into two teams.
 - **Team Division:** Random or player-selected team assignments.
 - **Obstacle-filled Environment:** Track with indestructible obstacles where players can take cover.
 - **Eliminations:** Players can handcuff thieves a maximum of 3 times per thief to eliminate opponents, which gives points.
